@@ -13,14 +13,73 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BenyCar Soluções Automotivas",
-  description: "Autopeças e serviços automotivos de qualidade em Coronel Fabriciano, MG. Peças, manutenção e soluções para seu veículo.",
-  keywords: ["autopeças", "oficina mecânica", "Coronel Fabriciano", "BenyCar", "peças automotivas", "manutenção veicular"],
-  openGraph: {
-    title: "BenyCar Soluções Automotivas",
-    description: "Autopeças e serviços automotivos de qualidade",
-    type: "website",
+  title: {
+    default: "BenyCar Soluções Automotivas | Autopeças e Serviços em Coronel Fabriciano",
+    template: "%s | BenyCar"
   },
+  description: "BenyCar Soluções Automotivas - Autopeças e serviços automotivos de qualidade em Coronel Fabriciano, MG. Peças originais, manutenção preventiva e corretiva, diagnóstico especializado. Atendimento profissional para seu veículo.",
+  keywords: [
+    "BenyCar",
+    "autopeças",
+    "oficina mecânica",
+    "Coronel Fabriciano",
+    "Vale do Aço",
+    "Minas Gerais",
+    "peças automotivas",
+    "manutenção veicular",
+    "mecânica automotiva",
+    "peças originais",
+    "diagnóstico automotivo",
+    "serviços automotivos",
+    "conserto de carros",
+    "revisão automotiva"
+  ],
+  authors: [{ name: "BenyCar Soluções Automotivas" }],
+  creator: "BenyCar Soluções Automotivas",
+  publisher: "BenyCar Soluções Automotivas",
+  icons: {
+    icon: '/logo.png',
+    apple: '/logo.png',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'pt_BR',
+    url: 'https://benycar.com.br',
+    title: 'BenyCar Soluções Automotivas | Autopeças e Serviços',
+    description: 'Autopeças e serviços automotivos de qualidade em Coronel Fabriciano, MG. Peças originais, manutenção e diagnóstico especializado para seu veículo.',
+    siteName: 'BenyCar Soluções Automotivas',
+    images: [
+      {
+        url: '/logo.png',
+        width: 1200,
+        height: 630,
+        alt: 'BenyCar Soluções Automotivas - Autopeças e Serviços',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'BenyCar Soluções Automotivas | Autopeças e Serviços',
+    description: 'Autopeças e serviços automotivos de qualidade em Coronel Fabriciano, MG. Atendimento profissional para seu veículo.',
+    images: ['/logo.png'],
+  },
+  verification: {
+    google: 'google-site-verification-code',
+  },
+  alternates: {
+    canonical: 'https://benycar.com.br',
+  },
+  category: 'Autopeças e Serviços Automotivos',
 };
 
 export default function RootLayout({
@@ -29,7 +88,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" suppressHydrationWarning>
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+        <meta name="theme-color" content="#F5A623" />
+        <meta name="format-detection" content="telephone=yes" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+        <link rel="manifest" href="/manifest.json" />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
