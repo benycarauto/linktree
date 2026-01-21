@@ -269,7 +269,7 @@ export default function Home() {
           transition={{ delay: 0.4 }}
         >
           <IconTool size={25} className="text-amber-500" />
-          Seu carro nas mãos certas, <br className='md:hidden'/>com o padrão que ele merece
+          Seu carro nas mãos certas, <br className='md:hidden'/>com o padrão que ele merece!
           <IconEngine size={25} className="text-amber-500" />
         </motion.p>
 
