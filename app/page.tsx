@@ -21,7 +21,7 @@ const fadeInUp = {
 
 const links = [
   {
-    title: "WhatsApp",
+    title: "Agendamento / Orçamento",
     url: "https://wa.me/5531971518170",
     icon: <IconBrandWhatsapp size={24} />,
     color: "border-neutral-700/60 hover:border-emerald-500/70 hover:shadow-[0_0_25px_rgba(16,185,129,0.25)]",
@@ -251,23 +251,26 @@ export default function Home() {
           className="text-center mt-24 mb-2"
           {...fadeInUp}
         >
-          <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(245,166,35,0.4)]">
+          <h1 className="text-4xl md:text-5xl font-bold uppercase bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(245,166,35,0.4)] font-[family-name:var(--font-rajdhani)] tracking-wide">
             BenyCar
           </h1>
-          <h2 className="text-xl md:text-2xl font-medium text-neutral-400 mt-2">
+          <h2 className="text-xl md:text-2xl font-medium text-neutral-400 ">
             Soluções Automotivas
           </h2>
+          <p className="text-sm text-neutral-500 mt-2">
+            Oficina Multimarcas Especializada Ford e Caoa Cherry
+          </p>
         </motion.div>
 
         <motion.p
-          className="text-center mb-10 text-neutral-500 flex items-center justify-center gap-2"
+          className="text-center mb-10 text-neutral-500 flex items-center justify-center gap-6"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.4 }}
         >
-          <IconTool size={18} className="text-amber-500" />
-          Qualidade e confiança para seu veículo
-          <IconEngine size={18} className="text-amber-500" />
+          <IconTool size={25} className="text-amber-500" />
+          Seu carro nas mãos certas, <br className='md:hidden'/>com o padrão que ele merece
+          <IconEngine size={25} className="text-amber-500" />
         </motion.p>
 
         <motion.div 
@@ -309,7 +312,7 @@ export default function Home() {
               <div className={`p-2.5 rounded-lg bg-neutral-800/50 transition-all duration-300 ${link.iconBg} ${link.iconColor}`}> 
                 {link.icon}
               </div>
-              <span className="font-medium text-lg tracking-wide text-neutral-200">{link.title}</span>
+              <span className="font-medium text-lg max-md:text-base tracking-wide text-neutral-200">{link.title}</span>
               <motion.div
                 className="ml-auto text-neutral-600 group-hover:text-neutral-300 transition-colors"
                 whileHover={{ x: 5 }}
@@ -348,7 +351,7 @@ export default function Home() {
               </p>
               <p className="flex items-center justify-center gap-2 text-center">
                 <IconMapPin size={14} className="text-amber-500/60 flex-shrink-0" />
-                <span>Rua Vale da Madeira, Coronel Fabriciano, MG</span>
+                <span>Rua Vale da Madeira, 4258B, Morada do Vale, Coronel Fabriciano, MG</span>
               </p>
             </div>
 
