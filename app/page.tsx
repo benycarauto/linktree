@@ -351,7 +351,7 @@ export default function Home() {
               </p>
               <p className="flex items-center justify-center gap-2 text-center">
                 <IconMapPin size={14} className="text-amber-500/60 flex-shrink-0" />
-                <span>Rua Vale da Madeira, 4258B, Morada do Vale, Coronel Fabriciano, MG</span>
+                <span>Rua Vale da Madeira, 75, Morada do Vale, Coronel Fabriciano, MG</span>
               </p>
             </div>
 
