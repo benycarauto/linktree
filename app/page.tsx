@@ -38,7 +38,7 @@ const links = [
   },
   {
     title: "Localização",
-    url: "https://maps.app.goo.gl/1NvNYhUtMicg5ts39",
+    url: "https://www.google.com/maps/place/R.+Itaparica,+758+-+Giovanini,+Cel.+Fabriciano+-+MG,+35170-101/data=!4m2!3m1!1s0xa55682fbbf8525:0xbf8f623191b5727d?sa=X&ved=1t:242&ictx=111",
     icon: <IconMapPin size={24} />,
     color: "border-neutral-700/60 hover:border-sky-500/70 hover:shadow-[0_0_25px_rgba(14,165,233,0.25)]",
     iconBg: "group-hover:bg-sky-500/15",
@@ -351,7 +351,7 @@ export default function Home() {
               </p>
               <p className="flex items-center justify-center gap-2 text-center">
                 <IconMapPin size={14} className="text-amber-500/60 flex-shrink-0" />
-                <span>Rua Vale da Madeira, 75, Morada do Vale, Coronel Fabriciano, MG</span>
+                <span>Rua Itaparica, 758, Giovanini, Cel. Fabriciano-MG, 35170-101</span>
               </p>
             </div>
 
